@@ -13,13 +13,14 @@ The `Sales_prediction_-_Neural_Networks.ipynb` notebook forecasts daily sales fo
 
 ## Results
 
-- Seasonal Naive achieves an overall MAPE of ≈ 0.988 (about 99%).
-- With default settings, LSTM and TFT achieve approximately 62% and 63% MAPE, respectively; NBEATSx exceeds 84%.
+- Seasonal Naive achieves an overall MAPE of ≈ 0.988 (about 99%) on the test set.
+- With default settings, LSTM and TFT achieve approximately 62% and 63% MAPE, respectively; NBEATSx exceeds 84% on the test set.
 - After optimization on the test set: NBEATSx ≈ 68.7%, LSTM ≈ 54.6%, TFT ≈ 57.5%. LSTM has the best test result.
 - On recursive validation forecasts, the ranking changes: NBEATSx ≈ 55.4%, LSTM ≈ 70.3%, and TFT ≈ 61.6%. NBEATSx performs best here, while LSTM does worse than on the test set.
 
 ## Conclusions
 
 Optimization improves results over the simple seasonal baseline, but errors remain high. The best model depends on the evaluation period: LSTM leads on the test set, while NBEATSx leads on recursive validation. Many series have low daily sales (0–10 units), so an error of just one or two units can substantially increase MAPE. Interpret results with this property of the data and metric in mind.
+
 
 
